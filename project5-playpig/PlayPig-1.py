@@ -34,11 +34,12 @@ def play_pig():
        if choice == 'STOP':
            break
        outcome = roll_dice()
+      if outcome == -1:
+           break
        roll_history += [outcome]
        total += outcome
        print(f"Your total is {total}.")
-       if outcome == -1:
-           break
+     
        if total >= 100:
            print("You reached 100!")
            return roll_history
@@ -91,8 +92,14 @@ for i in range(len(player)):
 if winner == 100:
     print("No winner this game.")
 
-elif player[0] == player[1]:
-    print(f"{player[i].upper()} and {player[i].upper()} tie.")
-    
+elif len(num_rolls) > 1 and num_rolls.count(winner) > 1:
+    tied_players = []
+
+    for i in range(len(player)):
+        if num_rolls[i] == winner:
+            tied_players += [player[i].upper()]
+
+    print(f"{' and '.join(tied_players)} tie.")
+
 else:
     print(f"The winner is {player[winner_name].upper()} in {winner} rolls.")
