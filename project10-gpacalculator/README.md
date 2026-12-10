@@ -1,39 +1,39 @@
 # GPA Calculator
 
 ## Description
-This program calculates a student's Grade Point Average (GPA) based on the courses they have taken, the number of credits for each course, and the grades they received. It uses a Course class to store course information and calculate grade points.
 
-## Features
-- Allows the user to enter multiple courses.
-- Stores the course name, credit hours, and letter grade.
-- Converts letter grades into grade points:
-  - A = 4.0
-  - B = 3.0
-  - C = 2.0
-  - D = 1.0
-  - F = 0.0
-- Checks that credits are positive and grades are valid.
-- Displays the courses and grades entered.
-- Sorts and displays grades alphabetically.
-- Calculates and displays the final GPA to three decimal places.
+This Python program calculates a student's Grade Point Average (GPA) based on the courses they have taken, the number of credits for each course, and the grades they received. The program uses a Course class to store each course's name, credit hours, and letter grade. It converts letter grades into grade points, checks that the grades and credits are valid, and calculates the student's GPA. It also displays the courses entered and lists the grades in alphabetical order.
 
-## How to Run
-1. Open the program in a Python IDE.
-2. Run `GPACalculator.py`.
-3. Enter the number of courses you took.
-4. Enter each course's name, letter grade, and number of credits.
-5. The program will display your grades and calculated GPA.
+## Skills Practiced:
+- Creating classes and objects
+- Using constructors (`__init__`)
+- Using properties and setters
+- Using lists to store objects
+- Using for loops
+- Collecting user input
+- Using if statements
+- Validating user input
+- Creating and calling functions
+- Using list comprehensions
+- Sorting lists
+- Calculating averages
 
-## How GPA Is Calculated
-The program multiplies each course's grade points by its credit hours. It then adds the total grade points and divides by the total number of credits.
+## What I Learned:
+- How to create a class to organize course information
+- How to use constructors to initialize object attributes
+- How to use properties and setters to validate information
+- How to convert letter grades into grade points
+- How to store multiple objects in a list
+- How to use a function to calculate GPA
+- How to sort and display information from a list
+- How to calculate a weighted GPA based on credit hours
 
-**Formula:**
-
-GPA = Total Grade Points / Total Credit Hours
-
-## Requirements
-- Python 3
-- No additional libraries are required.
+## Future Improvements
+- Allow users to calculate GPAs for multiple semesters
+- Add plus and minus letter grades (A+, B-, etc.)
+- Allow users to save their course information
+- Add an option to edit or remove courses
+- Display the total number of credits completed
 
 ## Author
-Created as a Computer Science 1 programming project.
+Created by Chloe Williams as a part of my Computer Science I course-work.
